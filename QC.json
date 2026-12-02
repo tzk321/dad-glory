@@ -1,0 +1,79 @@
+{
+  "status": "technical-pass; final-contact-and-boundary-visual-review-pass",
+  "visualReview": {"finalFramesInspected":12,"boundaryFramesInspected":16,"fullResolutionDetail":"79s lunch drawing and Chinese typography inspected","observations":"No missing CJK glyphs, clipped main text or overlapping content observed in samples; smooth chapter chunk continuity; night-to-paper transition intentional. Not a claim of watching every frame in realtime."},
+  "duration": 96,
+  "frames": 2880,
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "videoCodec": "h264",
+  "audioCodec": "aac",
+  "audioRate": 48000,
+  "loudnessLUFS": -15.1,
+  "truePeakDBTP": -1.33,
+  "loudnessRangeLU": 5.8,
+  "blackSegments": [],
+  "monotonicFramePTS": true,
+  "randomSeekMatch": true,
+  "brightnessSamples": [
+    {
+      "second": 4.5,
+      "meanLuma": 32.13
+    },
+    {
+      "second": 14.4,
+      "meanLuma": 25.15
+    },
+    {
+      "second": 26.6,
+      "meanLuma": 25.2
+    },
+    {
+      "second": 29.5,
+      "meanLuma": 24.77
+    },
+    {
+      "second": 33,
+      "meanLuma": 24.92
+    },
+    {
+      "second": 36.7,
+      "meanLuma": 25.0
+    },
+    {
+      "second": 46.6,
+      "meanLuma": 39.22
+    },
+    {
+      "second": 58,
+      "meanLuma": 40.89
+    },
+    {
+      "second": 67,
+      "meanLuma": 25.81
+    },
+    {
+      "second": 79,
+      "meanLuma": 223.45
+    },
+    {
+      "second": 88,
+      "meanLuma": 223.65
+    },
+    {
+      "second": 94.5,
+      "meanLuma": 224.54
+    }
+  ],
+  "bytes": 6433896,
+  "sha256": "59608a09c968b0951d53ec8a33d1e1bcd9ae1e0a3b85035cd30efe6e4c3d9b96",
+  "renderEnvironment": "User phone / Kali Linux aarch64 / Chromium / Remotion4.0.539",
+  "limitations": [
+    "No original camera footage or portrait; all landscapes illustrative",
+    "Narration is generic synthetic voice, not son/father recording",
+    "Source facts transcribed from family-provided archive, not fully reverified against original URLs",
+    "Audio measured and narration text checked; no claim of human audition"
+  ]
+}

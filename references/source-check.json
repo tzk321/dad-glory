@@ -1,0 +1,17 @@
+{
+  "sampleHashes": "match original manifests",
+  "fontCoverage": {
+    "sans": {
+      "chineseCharactersTested": 236,
+      "missing": []
+    },
+    "serif": {
+      "chineseCharactersTested": 236,
+      "missing": []
+    }
+  },
+  "voiceSegmentsFitChapters": true,
+  "chaptersContiguous": true,
+  "onScreenFakeQuoteRemoved": true,
+  "classification": "family-provided archive; not independently fully verified"
+}

@@ -1,0 +1,1668 @@
+[
+  {
+    "note": 50,
+    "at": 0,
+    "duration": 2.8,
+    "gain": 0.1875,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 0.0,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 0.75,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 1.5,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 73,
+    "at": 2.25,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 0.0,
+    "duration": 1.3,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 78,
+    "at": 1.5,
+    "duration": 0.6,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 57,
+    "at": 3,
+    "duration": 2.8,
+    "gain": 0.1875,
+    "role": "bass"
+  },
+  {
+    "note": 61,
+    "at": 3.0,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 3.75,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 4.5,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 5.25,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 78,
+    "at": 3.0,
+    "duration": 1.3,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 76,
+    "at": 4.5,
+    "duration": 1.2,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 59,
+    "at": 6,
+    "duration": 2.8,
+    "gain": 0.1875,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 6.0,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 6.75,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 7.5,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 8.25,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 6.0,
+    "duration": 1.3,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 73,
+    "at": 7.5,
+    "duration": 0.6,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 55,
+    "at": 9,
+    "duration": 2.8,
+    "gain": 0.1875,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 9.0,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 9.75,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 10.5,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 11.25,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 9.0,
+    "duration": 2.5,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 50,
+    "at": 12,
+    "duration": 2.8,
+    "gain": 0.1875,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 12.0,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 12.75,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 13.5,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 76,
+    "at": 14.25,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 12.0,
+    "duration": 0.6,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 76,
+    "at": 12.75,
+    "duration": 0.6,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 78,
+    "at": 13.5,
+    "duration": 1.2,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 57,
+    "at": 15,
+    "duration": 2.8,
+    "gain": 0.1875,
+    "role": "bass"
+  },
+  {
+    "note": 61,
+    "at": 15.0,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 15.75,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 16.5,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 73,
+    "at": 17.25,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 81,
+    "at": 15.0,
+    "duration": 1.3,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 78,
+    "at": 16.5,
+    "duration": 1.1,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 52,
+    "at": 18,
+    "duration": 2.8,
+    "gain": 0.1875,
+    "role": "bass"
+  },
+  {
+    "note": 64,
+    "at": 18.0,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 18.75,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 67,
+    "at": 19.5,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 20.25,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 76,
+    "at": 18.0,
+    "duration": 1.2,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 74,
+    "at": 19.5,
+    "duration": 0.6,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 73,
+    "at": 20.25,
+    "duration": 0.6,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 57,
+    "at": 21,
+    "duration": 2.8,
+    "gain": 0.1875,
+    "role": "bass"
+  },
+  {
+    "note": 61,
+    "at": 21.0,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 67,
+    "at": 21.75,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 22.5,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 23.25,
+    "duration": 1.25,
+    "gain": 0.15000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 21.0,
+    "duration": 2.5,
+    "gain": 0.23249999999999998,
+    "role": "theme"
+  },
+  {
+    "note": 50,
+    "at": 24,
+    "duration": 2.8,
+    "gain": 0.22,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 24.0,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 24.75,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 25.5,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 73,
+    "at": 26.25,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 24.0,
+    "duration": 1.3,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 78,
+    "at": 25.5,
+    "duration": 0.6,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 81,
+    "at": 26.25,
+    "duration": 0.65,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 57,
+    "at": 27,
+    "duration": 2.8,
+    "gain": 0.22,
+    "role": "bass"
+  },
+  {
+    "note": 61,
+    "at": 27.0,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 27.75,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 28.5,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 29.25,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 78,
+    "at": 27.0,
+    "duration": 1.3,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 76,
+    "at": 28.5,
+    "duration": 1.2,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 59,
+    "at": 30,
+    "duration": 2.8,
+    "gain": 0.22,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 30.0,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 30.75,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 31.5,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 32.25,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 30.0,
+    "duration": 1.3,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 73,
+    "at": 31.5,
+    "duration": 0.6,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 71,
+    "at": 32.25,
+    "duration": 0.65,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 55,
+    "at": 33,
+    "duration": 2.8,
+    "gain": 0.22,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 33.0,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 33.75,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 34.5,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 35.25,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 33.0,
+    "duration": 2.5,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 50,
+    "at": 36,
+    "duration": 2.8,
+    "gain": 0.22,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 36.0,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 36.75,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 37.5,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 76,
+    "at": 38.25,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 36.0,
+    "duration": 0.6,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 76,
+    "at": 36.75,
+    "duration": 0.6,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 78,
+    "at": 37.5,
+    "duration": 1.2,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 57,
+    "at": 39,
+    "duration": 2.8,
+    "gain": 0.22,
+    "role": "bass"
+  },
+  {
+    "note": 61,
+    "at": 39.0,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 39.75,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 40.5,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 73,
+    "at": 41.25,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 81,
+    "at": 39.0,
+    "duration": 1.3,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 78,
+    "at": 40.5,
+    "duration": 1.1,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 52,
+    "at": 42,
+    "duration": 2.8,
+    "gain": 0.22,
+    "role": "bass"
+  },
+  {
+    "note": 64,
+    "at": 42.0,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 42.75,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 67,
+    "at": 43.5,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 44.25,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 76,
+    "at": 42.0,
+    "duration": 1.2,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 74,
+    "at": 43.5,
+    "duration": 0.6,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 73,
+    "at": 44.25,
+    "duration": 0.6,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 57,
+    "at": 45,
+    "duration": 2.8,
+    "gain": 0.22,
+    "role": "bass"
+  },
+  {
+    "note": 61,
+    "at": 45.0,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 67,
+    "at": 45.75,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 46.5,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 47.25,
+    "duration": 1.25,
+    "gain": 0.17600000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 45.0,
+    "duration": 2.5,
+    "gain": 0.2728,
+    "role": "theme"
+  },
+  {
+    "note": 50,
+    "at": 48,
+    "duration": 2.8,
+    "gain": 0.2625,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 48.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 48.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 49.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 73,
+    "at": 49.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 50.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 50.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 48.0,
+    "duration": 1.3,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 78,
+    "at": 49.5,
+    "duration": 0.6,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 81,
+    "at": 50.25,
+    "duration": 0.65,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 57,
+    "at": 51,
+    "duration": 2.8,
+    "gain": 0.2625,
+    "role": "bass"
+  },
+  {
+    "note": 61,
+    "at": 51.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 51.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 52.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 52.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 53.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 53.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 78,
+    "at": 51.0,
+    "duration": 1.3,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 76,
+    "at": 52.5,
+    "duration": 1.2,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 59,
+    "at": 54,
+    "duration": 2.8,
+    "gain": 0.2625,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 54.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 54.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 55.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 55.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 56.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 56.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 54.0,
+    "duration": 1.3,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 73,
+    "at": 55.5,
+    "duration": 0.6,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 71,
+    "at": 56.25,
+    "duration": 0.65,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 55,
+    "at": 57,
+    "duration": 2.8,
+    "gain": 0.2625,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 57.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 57.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 58.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 58.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 59.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 59.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 57.0,
+    "duration": 2.5,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 50,
+    "at": 60,
+    "duration": 2.8,
+    "gain": 0.2625,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 60.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 60.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 61.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 76,
+    "at": 61.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 62.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 62.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 60.0,
+    "duration": 0.6,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 76,
+    "at": 60.75,
+    "duration": 0.6,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 78,
+    "at": 61.5,
+    "duration": 1.2,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 57,
+    "at": 63,
+    "duration": 2.8,
+    "gain": 0.2625,
+    "role": "bass"
+  },
+  {
+    "note": 61,
+    "at": 63.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 63.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 64.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 73,
+    "at": 64.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 65.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 65.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 81,
+    "at": 63.0,
+    "duration": 1.3,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 78,
+    "at": 64.5,
+    "duration": 1.1,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 52,
+    "at": 66,
+    "duration": 2.8,
+    "gain": 0.2625,
+    "role": "bass"
+  },
+  {
+    "note": 64,
+    "at": 66.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 67,
+    "at": 66.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 67.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 67.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 68.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 67,
+    "at": 68.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 76,
+    "at": 66.0,
+    "duration": 1.2,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 74,
+    "at": 67.5,
+    "duration": 0.6,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 73,
+    "at": 68.25,
+    "duration": 0.6,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 57,
+    "at": 69,
+    "duration": 2.8,
+    "gain": 0.2625,
+    "role": "bass"
+  },
+  {
+    "note": 61,
+    "at": 69.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 69.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 67,
+    "at": 70.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 71,
+    "at": 70.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 67,
+    "at": 71.0,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 71.5,
+    "duration": 1.25,
+    "gain": 0.21000000000000002,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 69.0,
+    "duration": 2.5,
+    "gain": 0.3255,
+    "role": "theme"
+  },
+  {
+    "note": 50,
+    "at": 72,
+    "duration": 2.8,
+    "gain": 0.165,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 72.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 73.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 74.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 72.0,
+    "duration": 1.3,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 57,
+    "at": 75,
+    "duration": 2.8,
+    "gain": 0.165,
+    "role": "bass"
+  },
+  {
+    "note": 61,
+    "at": 75.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 76.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 77.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 78,
+    "at": 75.0,
+    "duration": 1.3,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 59,
+    "at": 78,
+    "duration": 2.8,
+    "gain": 0.165,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 78.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 79.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 80.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 78.0,
+    "duration": 1.3,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 55,
+    "at": 81,
+    "duration": 2.8,
+    "gain": 0.165,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 81.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 82.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 83.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 81.0,
+    "duration": 2.5,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 50,
+    "at": 84,
+    "duration": 2.8,
+    "gain": 0.165,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 84.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 85.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 86.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 84.0,
+    "duration": 0.6,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 76,
+    "at": 84.75,
+    "duration": 0.6,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 78,
+    "at": 85.5,
+    "duration": 1.2,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 57,
+    "at": 87,
+    "duration": 2.8,
+    "gain": 0.165,
+    "role": "bass"
+  },
+  {
+    "note": 61,
+    "at": 87.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 88.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 89.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 81,
+    "at": 87.0,
+    "duration": 1.3,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 78,
+    "at": 88.5,
+    "duration": 1.1,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 57,
+    "at": 90,
+    "duration": 2.8,
+    "gain": 0.165,
+    "role": "bass"
+  },
+  {
+    "note": 61,
+    "at": 90.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 91.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 64,
+    "at": 92.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 76,
+    "at": 90.0,
+    "duration": 1.2,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 74,
+    "at": 91.5,
+    "duration": 0.6,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 73,
+    "at": 92.25,
+    "duration": 0.6,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 50,
+    "at": 93,
+    "duration": 2.8,
+    "gain": 0.165,
+    "role": "bass"
+  },
+  {
+    "note": 62,
+    "at": 93.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 69,
+    "at": 94.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 66,
+    "at": 95.0,
+    "duration": 1.25,
+    "gain": 0.132,
+    "role": "arpeggio"
+  },
+  {
+    "note": 74,
+    "at": 93.0,
+    "duration": 3.3,
+    "gain": 0.2046,
+    "role": "theme"
+  },
+  {
+    "note": 62,
+    "at": 62.0,
+    "duration": 3.5,
+    "gain": 0.22,
+    "role": "hero"
+  },
+  {
+    "note": 66,
+    "at": 62.0,
+    "duration": 3.5,
+    "gain": 0.22,
+    "role": "hero"
+  },
+  {
+    "note": 69,
+    "at": 62.0,
+    "duration": 3.5,
+    "gain": 0.22,
+    "role": "hero"
+  },
+  {
+    "note": 74,
+    "at": 62.0,
+    "duration": 3.5,
+    "gain": 0.22,
+    "role": "hero"
+  },
+  {
+    "note": 81,
+    "at": 62.0,
+    "duration": 3.5,
+    "gain": 0.22,
+    "role": "hero"
+  }
+]

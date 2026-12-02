@@ -1,0 +1,72 @@
+[
+  {
+    "id": "opening",
+    "file": "voice/opening.wav",
+    "at": 0.8,
+    "duration": 3.96,
+    "tempo": 1
+  },
+  {
+    "id": "begin",
+    "file": "voice/begin.wav",
+    "at": 8.6,
+    "duration": 8.928,
+    "tempo": 1
+  },
+  {
+    "id": "career",
+    "file": "voice/career.wav",
+    "at": 18.5,
+    "duration": 8.952,
+    "tempo": 1
+  },
+  {
+    "id": "field",
+    "file": "voice/field.wav",
+    "at": 28.6,
+    "duration": 8.184,
+    "tempo": 1
+  },
+  {
+    "id": "lake",
+    "file": "voice/lake.wav",
+    "at": 38.8,
+    "duration": 9.264,
+    "tempo": 1
+  },
+  {
+    "id": "together",
+    "file": "voice/together.wav",
+    "at": 50.8,
+    "duration": 8.112,
+    "tempo": 1
+  },
+  {
+    "id": "honor",
+    "file": "voice/honor.wav",
+    "at": 62.6,
+    "duration": 9.149999999999999,
+    "tempo": 1.0649180327868855
+  },
+  {
+    "id": "care",
+    "file": "voice/care.wav",
+    "at": 72.5,
+    "duration": 7.992,
+    "tempo": 1
+  },
+  {
+    "id": "father",
+    "file": "voice/father.wav",
+    "at": 82.6,
+    "duration": 5.616,
+    "tempo": 1
+  },
+  {
+    "id": "ending",
+    "file": "voice/ending.wav",
+    "at": 90.2,
+    "duration": 4.968,
+    "tempo": 1
+  }
+]

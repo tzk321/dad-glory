@@ -1,0 +1,7 @@
+out/
+public/
+node_modules/
+.DS_Store
+*.mp4
+*.wav
+*.mp3

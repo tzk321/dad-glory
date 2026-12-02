@@ -1,0 +1,58 @@
+[
+  {
+    "name": "UR1_C4_f_RR1.wav",
+    "upstreamPath": "Keys/Upright Nr1/UR1_C4_f_RR1.wav",
+    "gitBlobSha1": "d76c049063c299b9e78587cab7600882b3de0b58",
+    "sha256": "c804b8af3109aee316a8e0551ed66e2fdc7861369aebafaa9b872f104f11b8fd",
+    "bytes": 3262386,
+    "sampleRate": 44100,
+    "channels": 2,
+    "durationSeconds": 18.46544217687075,
+    "strongPeakHz": 522.18017578125,
+    "strongPeakMidi": 71.96452996793656,
+    "license": "CC0-1.0",
+    "source": "https://github.com/sgossner/VSCO-2-CE"
+  },
+  {
+    "name": "UR1_C5_f_RR1.wav",
+    "upstreamPath": "Keys/Upright Nr1/UR1_C5_f_RR1.wav",
+    "gitBlobSha1": "aca4969e3bd81b18eae2a45ad41aee1d4c4a192d",
+    "sha256": "ee5a4568c4be267904908fc7e67ddf284980a8025667d0aee09f3ef39ce8efb6",
+    "bytes": 1910466,
+    "sampleRate": 44100,
+    "channels": 2,
+    "durationSeconds": 10.801496598639456,
+    "strongPeakHz": 522.8530883789062,
+    "strongPeakMidi": 71.98682532258356,
+    "license": "CC0-1.0",
+    "source": "https://github.com/sgossner/VSCO-2-CE"
+  },
+  {
+    "name": "UR1_C6_f_RR1.wav",
+    "upstreamPath": "Keys/Upright Nr1/UR1_C6_f_RR1.wav",
+    "gitBlobSha1": "96a2005cbe74a9ccc5ac6f9ee554c5caeff65041",
+    "sha256": "76fa05988e93d40180b70dd65d93cffe185483b73658026f8b5b195ff7aa6567",
+    "bytes": 1184214,
+    "sampleRate": 44100,
+    "channels": 2,
+    "durationSeconds": 6.669297052154195,
+    "strongPeakHz": 1048.3978271484375,
+    "strongPeakMidi": 84.03133007843105,
+    "license": "CC0-1.0",
+    "source": "https://github.com/sgossner/VSCO-2-CE"
+  },
+  {
+    "name": "UR1_C7_f_RR1.wav",
+    "upstreamPath": "Keys/Upright Nr1/UR1_C7_f_RR1.wav",
+    "gitBlobSha1": "fad2dd6a4d9da48b3dcee5ec6383821b51128fc7",
+    "sha256": "11d1ca9691f0202aaf7588ca5435abf34cb96bc4bfd8a06dcb3ebcacee3100ab",
+    "bytes": 670740,
+    "sampleRate": 44100,
+    "channels": 2,
+    "durationSeconds": 3.763514739229025,
+    "strongPeakHz": 2103.8612365722656,
+    "strongPeakMidi": 96.08956948462463,
+    "license": "CC0-1.0",
+    "source": "https://github.com/sgossner/VSCO-2-CE"
+  }
+]
